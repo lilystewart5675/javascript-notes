@@ -29,3 +29,5 @@ namespace TSqlFormatter.Interfaces
 }
 
 // d705c3
+
+// 120573

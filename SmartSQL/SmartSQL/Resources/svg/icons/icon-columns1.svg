@@ -8,3 +8,4 @@
         <path d="M256 640h256v256H320a64 64 0 0 1-64-64v-192zM512 640h256v192a64 64 0 0 1-64 64H512v-256z" fill="#A3D3FF"></path>
         <path d="M512 384h256v256H512z" fill="#BADEFF"></path>
 </svg>
+
